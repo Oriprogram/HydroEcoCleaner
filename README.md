@@ -1,6 +1,5 @@
-# HydroEcoCleaner (DISCONTINUED)
+# HydroEcoCleaner
 <img src="https://github.com/Oriprogram/HydroEcoCleaner/blob/main/image_6f4a37.png"/>
-
 ## What is this?
 
 This is a robot designed to clean floating trash from water surfaces. It is inspired by the The Ocean Cleanup's Interceptor. We designed it specifically to make it cheaper and more aligned for smaller water bodies.
