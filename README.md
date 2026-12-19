@@ -1,3 +1,5 @@
+Completed for Infomatrix Asia 2025 (Bronze) and ISMART Robot Olympiad 2025 (Gold). Repository archived after team members transitioned to different schools.
+
 # HydroEcoCleaner
 <img src="https://github.com/Oriprogram/HydroEcoCleaner/blob/main/image_6f4a37.png"/>
 ## What is this?
